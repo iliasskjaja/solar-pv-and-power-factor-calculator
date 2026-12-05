@@ -1,5 +1,9 @@
 # Solar PV & power factor calculator
 
+![CI](https://github.com/iliasskjaja/solar-pv-and-power-factor-calculator/actions/workflows/ci.yml/badge.svg)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 Two field calculators for electrical power engineers, on one page:
 
 1. **Three-phase power factor correction** — required capacitor bank in kVAR, before/after line current, and the bank capacitance per phase.
